@@ -1,5 +1,5 @@
 # 💫 About Me:
-⚛︎ Welcome to Nakoto's Interlude ⚛︎<br><br>Hello I am Nana (˶ᵔᗜᵔ˶)ﾉﾞ<br>A Ghanian through and through 🇬🇭<br>I am currently building skills in:<br>- Computer Science‧₊˚✩ ₊˚💻⊹♡ <br>- Mechanical Engineering⚙️⚙️🤖💻🛠️<br>I love to cook and try different cuisines⟡𓌉◯𓇋₊˚⊹♡<br>Traveling around the world is a passion I hold dear.ೃ࿔ ✈︎ *:･<br>I take photos on every street I am on˙✧˖°📷 ༘ ⋆｡˚<br><br><br>
+⚛︎ Welcome to Nakoto's Interlude ⚛︎<br><br>Hello I am Nana B (˶ᵔᗜᵔ˶)ﾉﾞ<br>A Ghanian in everyway 🇬🇭<br>I am currently building skills in:<br>- Computer Science‧₊˚✩ ₊˚💻⊹♡ <br>- Engineering⚙️🤖💻🛠️<br>I love to cook and try different cuisines⟡𓌉◯𓇋₊˚⊹♡<br>Traveling around the world is a passion I hold dear.ೃ࿔ ✈︎ *:･<br>I take photos on every street I am on˙✧˖°📷 ༘ ⋆｡˚<br><br><br>
 
 
 ## 🌐 Socials:
